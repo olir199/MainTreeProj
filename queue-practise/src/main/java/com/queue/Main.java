@@ -22,7 +22,8 @@ public class Main {
         priorityQueueLabB.someTestMethod();*/
         BlockingQueueLabC blockingQueueLabC = new BlockingQueueLabC(customerTicketList);
         try {
-            blockingQueueLabC.runProducerConsumer();
+            //blockingQueueLabC.runProducerConsumer();
+            blockingQueueLabC.runWithVirtualThreads();
         } catch (InterruptedException e) {
             throw new RuntimeException(e);
         }
